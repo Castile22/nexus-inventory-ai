@@ -1,0 +1,36 @@
+# Dependencies (reinstall with `npm install`)
+node_modules/
+
+# Portable Node runtime for the offline launcher (too large for Git)
+runtime/
+
+# Build output (regenerate with `npm run build`)
+dist/
+
+# Local database / sales data
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# Locally generated self-signed certificates
+certs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local env / secrets
+.env
+.env.*
+
+# Temp / debug files
+exp_out.txt
+exp_err.txt
+.freebuff/
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
